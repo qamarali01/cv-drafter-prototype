@@ -1,0 +1,50 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [],
+  "employment_record": [
+    {
+      "from_year": "",
+      "to_year": "",
+      "employer": "",
+      "positions_held": "Led design and deployment of 50MW solar PV plant in राजस्थान"
+    }
+  ],
+  "detailed_tasks": [
+    "Lead design and deployment of solar projects, ensuring compliance with standards.",
+    "Conduct feasibility studies for solar installations, focusing on viability.",
+    "Manage EPC contractors to ensure project milestones are met."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Utility-scale solar farm (50MW)",
+      "year": "",
+      "location": "राजस्थान",
+      "client": "",
+      "main_project_features": "Design and deployment of a large-scale solar PV plant.",
+      "positions_held": "Project Lead",
+      "activities_performed": "Led design and deployment, ensuring compliance and managing EPC contractors."
+    }
+  ],
+  "world_bank_affiliation": ""
+}

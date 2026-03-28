@@ -1,0 +1,103 @@
+{
+  "personal_info": {
+    "full_name": "Rohan Sharma",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "rohan.sharma@email.com",
+    "phone": "+91-9876543210",
+    "address": "New Delhi, India"
+  },
+  "proposed_position": "Senior Renewable Energy Consultant",
+  "employer": "",
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": "2016"
+    },
+    {
+      "institution": "NIT Jaipur",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": "2014"
+    }
+  ],
+  "certifications": [
+    "Certified Renewable Energy Professional (CREP)",
+    "PMP (Project Management Professional)"
+  ],
+  "training": [],
+  "countries_of_experience": [
+    "India",
+    "Kenya",
+    "Tanzania"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Hindi",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "2021",
+      "to_year": "Present",
+      "employer": "GreenGrid Consulting",
+      "positions_held": "Senior Consultant – Renewable Energy"
+    },
+    {
+      "from_year": "2018",
+      "to_year": "2021",
+      "employer": "Terra Advisory",
+      "positions_held": "Energy Analyst"
+    },
+    {
+      "from_year": "2016",
+      "to_year": "2018",
+      "employer": "SunPower India",
+      "positions_held": "Junior Engineer"
+    }
+  ],
+  "detailed_tasks": [
+    "Conduct feasibility studies and due diligence for renewable energy projects.",
+    "Lead consulting efforts for solar and wind energy projects.",
+    "Provide technical and strategic advice for rural electrification programs."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "120 MW Solar + Storage Project",
+      "year": "2021",
+      "location": "India",
+      "client": "ADB",
+      "main_project_features": "Feasibility and due diligence",
+      "positions_held": "Lead Consultant",
+      "activities_performed": "Led the feasibility study and due diligence process for a large-scale solar and storage project, ensuring compliance with technical and financial standards."
+    },
+    {
+      "project_name": "World Bank Rural Electrification Program",
+      "year": "2019-2020",
+      "location": "Kenya, Tanzania",
+      "client": "World Bank",
+      "main_project_features": "Rural electrification",
+      "positions_held": "Consultant",
+      "activities_performed": "Provided strategic advice and technical support for the implementation of rural electrification initiatives, enhancing energy access in remote areas."
+    },
+    {
+      "project_name": "50 MW Wind Farm Feasibility Study",
+      "year": "2018",
+      "location": "Gujarat",
+      "client": "Private Developer",
+      "main_project_features": "Feasibility study for wind farm",
+      "positions_held": "Energy Analyst",
+      "activities_performed": "Conducted comprehensive feasibility studies for a proposed wind farm, including site assessment and resource analysis."
+    }
+  ],
+  "world_bank_affiliation": "Supported World Bank-funded rural electrification program in East Africa"
+}

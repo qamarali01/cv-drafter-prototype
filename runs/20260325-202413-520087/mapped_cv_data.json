@@ -1,0 +1,57 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    },
+    {
+      "institution": "IIT Delhi",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [],
+  "employment_record": [],
+  "detailed_tasks": [
+    "Design and deployment of solar PV plants",
+    "Conduct feasibility studies for solar installations",
+    "Manage EPC contractors and ensure compliance with international standards"
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Commercial rooftop solar projects (5MW cumulative)",
+      "year": "",
+      "location": "India",
+      "client": "",
+      "main_project_features": "Feasibility studies for rooftop solar installations",
+      "positions_held": "Managed EPC contractors",
+      "activities_performed": "Conducted feasibility studies for rooftop solar installations across India, Managed EPC contractors and ensured compliance with international standards"
+    },
+    {
+      "project_name": "Utility-scale solar farm (50MW)",
+      "year": "",
+      "location": "राजस्थान",
+      "client": "",
+      "main_project_features": "",
+      "positions_held": "",
+      "activities_performed": "Led design and deployment of 50MW solar PV plant"
+    }
+  ],
+  "world_bank_affiliation": ""
+}

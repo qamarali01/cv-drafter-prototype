@@ -1,0 +1,21 @@
+{
+  "session_id": "20260325-202653-086527",
+  "created_at": "2026-03-25T20:26:53.086865",
+  "source_cv_path": "sample-testing-cv/solar_engineer_cv.docx",
+  "brief": {
+    "target_format": "world_bank",
+    "terms_of_reference": "Deliver renewable energy feasibility support.\nSelect activities aligned to flood and drought resilience in energy/water interfaces.",
+    "job_description": "Consultant will support analysis and design of renewable energy systems with emphasis on climate resilience.",
+    "page_limit": 4,
+    "recruiter_comments": "Emphasize flood management relevance and remove less relevant projects. Keep tasks concise.\n\nAdjust language section: write Arabic as 'Fair' for speaking and 'Good' for reading.",
+    "source_cv_text": ""
+  },
+  "recruiter_comments_history": [
+    "Emphasize flood management relevance and remove less relevant projects. Keep tasks concise.",
+    "Adjust language section: write Arabic as 'Fair' for speaking and 'Good' for reading."
+  ],
+  "output_docx_paths": [
+    "runs_e2e/20260325-202653-086527/output_round_01_world_bank.docx",
+    "runs_e2e/20260325-202653-086527/output_round_02_world_bank.docx"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "personal_info": {
+    "full_name": "",
+    "date_of_birth": "16.02.1971",
+    "nationality": "Serbian",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Climate Resilience and Sustainability Analyst",
+  "employer": "Independent Energy Consultant",
+  "education": [
+    {
+      "institution": "University of Novi Sad – Serbia",
+      "degree": "University Degree in Economics (VII/1 Serbian national grade - equivalent to Master level)",
+      "date_obtained": "Dec 1996"
+    }
+  ],
+  "certifications": [],
+  "training": [
+    "International Seminar for Officers of Renewable Energy, Environment and Hygiene - Biogas Institute of Ministry of Agriculture, Chengdu, China, 15-29 Oct 2008",
+    "NL Agency - Sustainable Biomass and Biofuels, Netherlands 22-26 Jun 2009"
+  ],
+  "countries_of_experience": [
+    "Serbia",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "North Macedonia",
+    "Kosovo",
+    "Montenegro",
+    "Moldova"
+  ],
+  "languages": [
+    {
+      "language": "Serbian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "April 2023",
+      "to_year": "",
+      "employer": "Energy cooperative “Elektropionir” Serbia",
+      "positions_held": "Trainer"
+    },
+    {
+      "from_year": "June 2022",
+      "to_year": "January 2023",
+      "employer": "DHInfrastructure/ World Bank",
+      "positions_held": "Energy consultant"
+    },
+    {
+      "from_year": "May 2022",
+      "to_year": "July 2022",
+      "employer": "GIZ Serbia",
+      "positions_held": "RES Consultant"
+    },
+    {
+      "from_year": "June 2021",
+      "to_year": "December 2021",
+      "employer": "GIZ Serbia",
+      "positions_held": "National expert for RES and EE"
+    },
+    {
+      "from_year": "April 2021",
+      "to_year": "December 2021",
+      "employer": "USAID Serbia",
+      "positions_held": "Local expert – Renewable Energy"
+    }
+  ],
+  "detailed_tasks": [
+    "Conducted comparative analysis of water intensity across power generation assets",
+    "Assessed climate change impact on power sector operations",
+    "Collected and analyzed technical data related to thermal power plants",
+    "Supported data-driven insights for investment planning",
+    "Collaborated with teams to synthesize findings into recommendations"
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Assessment of the water intensity of the Serbian power sector",
+      "year": "June 2017 – November 2017",
+      "location": "Serbia",
+      "client": "Tractebel Engie Italy",
+      "main_project_features": "Assessment of water intensity in power sectors",
+      "positions_held": "Consultant",
+      "activities_performed": "Gathered data, comparative assessment within EBRD funded project"
+    },
+    {
+      "project_name": "Sector Study on Biomass-based Heating in the Western Balkans",
+      "year": "March 2015 – October 2017",
+      "location": "Western Balkans",
+      "client": "Tractebel Engineering Italy",
+      "main_project_features": "Identify investment options and policy measures for biomass heating",
+      "positions_held": "Team Leader",
+      "activities_performed": "Managed team, quality management, budget control, stakeholder engagement"
+    }
+  ],
+  "world_bank_affiliation": "Biomass-Based Heating in the Western Balkans – A Roadmap for Sustainable Development, World Bank, 2017"
+}

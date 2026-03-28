@@ -1,0 +1,195 @@
+{
+  "personal_info": {
+    "full_name": "DEJAN STOJADINOVIĆ",
+    "date_of_birth": "16 February 1971",
+    "nationality": "Serbian",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "",
+  "employer": "",
+  "education": [
+    {
+      "institution": "University of Novi Sad, Serbia",
+      "degree": "University Degree in Economics (Master Level)",
+      "date_obtained": "Dec 1996"
+    }
+  ],
+  "certifications": [],
+  "training": [
+    "International Seminar for Officers – Renewable Energy, Environment & Hygiene; Biogas Institute, Chengdu, China, October 2008",
+    "NL Agency Netherlands – Sustainable Biomass and Biofuels, June 2009",
+    "US International Visitor Leadership Program – Energy Security & Clean Energy Initiatives, September – October 2010"
+  ],
+  "countries_of_experience": [
+    "Serbia",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "North Macedonia",
+    "Kosovo",
+    "Montenegro"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Bosnian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Montenegrin",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Macedonian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Poor"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "1997",
+      "to_year": "Present",
+      "employer": "Self-Employed",
+      "positions_held": "Independent Energy Consultant"
+    },
+    {
+      "from_year": "Mar 2008",
+      "to_year": "Apr 2011",
+      "employer": "Ministry of Mining and Energy, Republic of Serbia",
+      "positions_held": "Assistant Minister of Renewable Resources"
+    },
+    {
+      "from_year": "Mar 2015",
+      "to_year": "Oct 2017",
+      "employer": "Tractebel Engie Italy (World Bank & WBIF)",
+      "positions_held": "Team Leader – Biomass-Based Heating Project"
+    },
+    {
+      "from_year": "Nov 2017",
+      "to_year": "Jul 2018",
+      "employer": "Tractebel Engie Italy (World Bank & WBIF funded)",
+      "positions_held": "Team Leader – Awareness Raising on Biomass Heating"
+    },
+    {
+      "from_year": "Jul 2007",
+      "to_year": "Mar 2008",
+      "employer": "Ministry of Mining and Energy, Serbia",
+      "positions_held": "Media Relations Advisor"
+    },
+    {
+      "from_year": "Mar 2007",
+      "to_year": "Jun 2007",
+      "employer": "Raiffeisen Investment AG Austria",
+      "positions_held": "Energy Expert"
+    },
+    {
+      "from_year": "Aug 2013",
+      "to_year": "Dec 2013",
+      "employer": "Hulla&Co. Human Dynamics, Austria",
+      "positions_held": "Communication/Visibility Expert"
+    },
+    {
+      "from_year": "Nov 2002",
+      "to_year": "May 2004",
+      "employer": "EPS Elektrovojvodina Novi Sad",
+      "positions_held": "Planning Economist"
+    },
+    {
+      "from_year": "Jun 2005",
+      "to_year": "Jun 2007",
+      "employer": "EPS Elektrovojvodina Novi Sad",
+      "positions_held": "Planning Economist"
+    },
+    {
+      "from_year": "Mar 2000",
+      "to_year": "Nov 2002",
+      "employer": "EPS Elektrovojvodina Novi Sad",
+      "positions_held": "Director of Public Relations Center"
+    },
+    {
+      "from_year": "Jan 1997",
+      "to_year": "Mar 2000",
+      "employer": "EPS Elektrovojvodina Novi Sad",
+      "positions_held": "Public Relations Assistant"
+    }
+  ],
+  "detailed_tasks": [],
+  "relevant_projects": [
+    {
+      "project_name": "Solar Developer Capacity Building",
+      "year": "Apr 2023",
+      "location": "Serbia",
+      "client": "Energy Cooperative ‘Elektropionir’",
+      "main_project_features": "Training concept and capacity building workshops for solar developers",
+      "positions_held": "Trainer",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Sustainable Heating Analysis",
+      "year": "Jun 2022 – Jan 2023",
+      "location": "Europe and Central Asia",
+      "client": "DHInfrastructure / World Bank",
+      "main_project_features": "Levelized Cost of Heating (LCOH) analysis, sustainable heating transition",
+      "positions_held": "Energy Consultant",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Renewable Energy & Prosumers",
+      "year": "Apr 2021 – Dec 2021",
+      "location": "Serbia",
+      "client": "USAID Serbia",
+      "main_project_features": "Regulatory framework for prosumers in Serbia",
+      "positions_held": "Local Expert",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Legal & Policy Assessment",
+      "year": "Jan 2021 – Nov 2022",
+      "location": "Bulgaria",
+      "client": "Black Sea Energy Research Centre",
+      "main_project_features": "Power-gas sector coupling assessment, energy storage roadmap",
+      "positions_held": "Expert",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Terminal Evaluation",
+      "year": "Oct 2020 – Dec 2020",
+      "location": "Serbia",
+      "client": "UNDP Serbia / Global Environment Facility (GEF)",
+      "main_project_features": "Terminal evaluation of GEF project on Energy Management Systems",
+      "positions_held": "National Consultant",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Biomass-Based Heating Project",
+      "year": "Mar 2015 – Oct 2017",
+      "location": "Western Balkans (6 countries)",
+      "client": "Tractebel Engie Italy (World Bank & WBIF)",
+      "main_project_features": "Sector study on biomass-based heating",
+      "positions_held": "Team Leader",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Awareness Raising on Biomass Heating",
+      "year": "Nov 2017 – Jul 2018",
+      "location": "Western Balkans",
+      "client": "Tractebel Engie Italy (World Bank & WBIF funded)",
+      "main_project_features": "Public awareness campaign on biomass heating",
+      "positions_held": "Team Leader",
+      "activities_performed": ""
+    }
+  ],
+  "world_bank_affiliation": ""
+}

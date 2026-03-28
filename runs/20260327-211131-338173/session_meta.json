@@ -1,0 +1,17 @@
+{
+  "session_id": "20260327-211131-338173",
+  "created_at": "2026-03-27T21:11:31.339377",
+  "source_cv_path": "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260327-211131-338173/source_cv.docx",
+  "brief": {
+    "target_format": "giz",
+    "terms_of_reference": "",
+    "job_description": "",
+    "page_limit": null,
+    "recruiter_comments": "",
+    "source_cv_text": ""
+  },
+  "recruiter_comments_history": [],
+  "output_docx_paths": [
+    "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260327-211131-338173/output_round_01_giz.docx"
+  ]
+}

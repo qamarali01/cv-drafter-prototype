@@ -1,0 +1,76 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    },
+    {
+      "institution": "IIT Delhi",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [],
+  "employment_record": [
+    {
+      "from_year": "",
+      "to_year": "",
+      "employer": "",
+      "positions_held": "Managed EPC contractors and ensured compliance with international standards"
+    },
+    {
+      "from_year": "",
+      "to_year": "",
+      "employer": "",
+      "positions_held": "Conducted feasibility studies for rooftop solar installations across India"
+    },
+    {
+      "from_year": "",
+      "to_year": "",
+      "employer": "",
+      "positions_held": "Led design and deployment of 50MW solar PV plant in राजस्थान"
+    }
+  ],
+  "detailed_tasks": [
+    "Lead the design and deployment of solar energy projects, ensuring compliance with international standards.",
+    "Conduct feasibility studies for solar installations, focusing on technical and economic viability.",
+    "Manage engineering, procurement, and construction (EPC) contractors to ensure project milestones are met."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Utility-scale solar farm (50MW)",
+      "year": "",
+      "location": "राजस्थान",
+      "client": "",
+      "main_project_features": "Design and deployment of a large-scale solar PV plant.",
+      "positions_held": "Project Lead",
+      "activities_performed": "Led the design and deployment of the solar PV plant, ensuring compliance with international standards and managing EPC contractors."
+    },
+    {
+      "project_name": "Commercial rooftop solar projects (5MW cumulative)",
+      "year": "",
+      "location": "India",
+      "client": "",
+      "main_project_features": "Feasibility studies and installations",
+      "positions_held": "Project Manager",
+      "activities_performed": "Conducted feasibility studies and managed the installation of rooftop solar projects across various commercial sites in India."
+    }
+  ],
+  "world_bank_affiliation": ""
+}

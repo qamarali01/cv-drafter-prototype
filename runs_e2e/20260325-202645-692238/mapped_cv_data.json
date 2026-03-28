@@ -1,0 +1,40 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    },
+    {
+      "institution": "IIT Delhi",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [],
+  "employment_record": [],
+  "detailed_tasks": [
+    "Lead the design and implementation of solar energy projects.",
+    "Conduct feasibility studies and site assessments for solar installations.",
+    "Develop technical specifications and project plans for solar energy systems.",
+    "Coordinate with cross-functional teams to ensure project delivery within scope and budget.",
+    "Provide technical guidance and support to junior engineers and project teams."
+  ],
+  "relevant_projects": [],
+  "world_bank_affiliation": ""
+}

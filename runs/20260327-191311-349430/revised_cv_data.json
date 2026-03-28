@@ -1,0 +1,104 @@
+{
+  "personal_info": {
+    "full_name": "Rohan Sharma",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "rohan.sharma@email.com",
+    "phone": "+91-9876543210",
+    "address": "New Delhi, India"
+  },
+  "proposed_position": "Senior Renewable Energy Consultant",
+  "employer": "",
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": "2016"
+    },
+    {
+      "institution": "NIT Jaipur",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": "2014"
+    }
+  ],
+  "certifications": [
+    "Certified Renewable Energy Professional (CREP)",
+    "PMP (Project Management Professional)"
+  ],
+  "training": [],
+  "countries_of_experience": [
+    "India",
+    "Kenya",
+    "Tanzania"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Hindi",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "2021",
+      "to_year": "Present",
+      "employer": "GreenGrid Consulting",
+      "positions_held": "Senior Consultant – Renewable Energy"
+    },
+    {
+      "from_year": "2018",
+      "to_year": "2021",
+      "employer": "Terra Advisory",
+      "positions_held": "Energy Analyst"
+    },
+    {
+      "from_year": "2016",
+      "to_year": "2018",
+      "employer": "SunPower India",
+      "positions_held": "Junior Engineer"
+    }
+  ],
+  "detailed_tasks": [
+    "Lead the design and implementation of renewable energy projects, focusing on solar and wind technologies.",
+    "Conduct feasibility studies and financial modeling for renewable energy projects.",
+    "Provide technical advisory services for rural electrification programs in developing countries.",
+    "Collaborate with international development banks and stakeholders to ensure project alignment with sustainable energy goals."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "120 MW Solar + Storage Project",
+      "year": "2020",
+      "location": "India",
+      "client": "ADB",
+      "main_project_features": "Solar + storage",
+      "positions_held": "Lead Consultant",
+      "activities_performed": "Led the project design and implementation, conducted feasibility studies, and coordinated with stakeholders to ensure project success."
+    },
+    {
+      "project_name": "Rural Electrification Program",
+      "year": "2019",
+      "location": "Kenya, Tanzania",
+      "client": "World Bank",
+      "main_project_features": "Electrification of rural areas using renewable energy sources",
+      "positions_held": "Technical Advisor",
+      "activities_performed": "Provided technical advisory services, conducted site assessments, and developed strategies for sustainable energy deployment."
+    },
+    {
+      "project_name": "50 MW Wind Farm Feasibility Study",
+      "year": "2018",
+      "location": "Gujarat",
+      "client": "State Government",
+      "main_project_features": "Feasibility study for wind energy development",
+      "positions_held": "Energy Analyst",
+      "activities_performed": "Conducted wind resource assessments, analyzed data for site selection, and prepared feasibility reports."
+    }
+  ],
+  "world_bank_affiliation": ""
+}

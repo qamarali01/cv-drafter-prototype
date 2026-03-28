@@ -1,0 +1,53 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    },
+    {
+      "institution": "IIT Delhi",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [],
+  "employment_record": [],
+  "detailed_tasks": [],
+  "relevant_projects": [
+    {
+      "project_name": "Utility-scale solar farm",
+      "year": "",
+      "location": "राजस्थान",
+      "client": "",
+      "main_project_features": "50MW",
+      "positions_held": "",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Commercial rooftop solar projects",
+      "year": "",
+      "location": "India",
+      "client": "",
+      "main_project_features": "5MW cumulative",
+      "positions_held": "",
+      "activities_performed": ""
+    }
+  ],
+  "world_bank_affiliation": ""
+}

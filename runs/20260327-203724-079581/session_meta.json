@@ -1,0 +1,17 @@
+{
+  "session_id": "20260327-203724-079581",
+  "created_at": "2026-03-27T20:37:24.089814",
+  "source_cv_path": "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260327-203724-079581/source_cv.docx",
+  "brief": {
+    "target_format": "world_bank",
+    "terms_of_reference": "",
+    "job_description": "Role Overview:\r\nContributed to climate resilience and sustainability analysis within the power sector, focusing on resource efficiency and climate risk assessment.\r\n\r\nKey Responsibilities:\r\n\r\nConducted comparative analysis of water intensity across power generation assets to evaluate resource usage and efficiency\r\nAssessed the potential impact of climate change on power sector operations and infrastructure\r\nCollected, validated, and analyzed technical data related to thermal power plants\r\nSupported data-driven insights to inform investment planning and climate adaptation strategies\r\nCollaborated with cross-functional teams to synthesize findings into actionable recommendations",
+    "page_limit": 4,
+    "recruiter_comments": "",
+    "source_cv_text": ""
+  },
+  "recruiter_comments_history": [],
+  "output_docx_paths": [
+    "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260327-203724-079581/output_round_01_world_bank.docx"
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "personal_info": {
+    "full_name": "",
+    "date_of_birth": "16.02.1971",
+    "nationality": "Serbian",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Climate Resilience and Sustainability Analyst",
+  "employer": "Independent Energy Consultant",
+  "education": [
+    {
+      "institution": "University of Novi Sad – Serbia",
+      "degree": "University Degree in Economics (VII/1 Serbian national grade - equivalent to Master level)",
+      "date_obtained": "Dec 1996"
+    }
+  ],
+  "certifications": [],
+  "training": [
+    "International Seminar for Officers of Renewable Energy, Environment and Hygiene - Biogas Institute of Ministry of Agriculture, Chengdu, China, 15-29 Oct 2008",
+    "NL Agency - Sustainable Biomass and Biofuels, Netherlands 22-26 Jun 2009",
+    "US International Visitor Leadership Program - Energy Security for the Future: Clean Energy and Alternative Fuels 11 September – 2 October 2010"
+  ],
+  "countries_of_experience": [
+    "Serbia",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "North Macedonia",
+    "Kosovo",
+    "Montenegro",
+    "Moldova"
+  ],
+  "languages": [
+    {
+      "language": "Serbian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Bosnian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Montenegrin",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Macedonian",
+      "speaking": "Poor",
+      "reading": "Good",
+      "writing": "Poor"
+    },
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "April 2023",
+      "to_year": "",
+      "employer": "Energy cooperative “Elektropionir” Serbia",
+      "positions_held": "Trainer (2 WD)"
+    },
+    {
+      "from_year": "June 2022",
+      "to_year": "January 2023",
+      "employer": "DHInfrastructure/ World Bank",
+      "positions_held": "Energy consultant (15 WD)"
+    },
+    {
+      "from_year": "October 2022",
+      "to_year": "",
+      "employer": "Energy cooperative “Elektropionir” Serbia",
+      "positions_held": "Trainer (2 WD)"
+    },
+    {
+      "from_year": "May 2022",
+      "to_year": "July 2022",
+      "employer": "GIZ Serbia",
+      "positions_held": "RES Consultant (31 WD)"
+    },
+    {
+      "from_year": "June 2021",
+      "to_year": "December 2021",
+      "employer": "GIZ Serbia",
+      "positions_held": "National expert for RES and EE (30 WD)"
+    },
+    {
+      "from_year": "April 2021",
+      "to_year": "December 2021",
+      "employer": "USAID Serbia",
+      "positions_held": "Local expert – Renewable Energy (40 WD)"
+    },
+    {
+      "from_year": "January 2021",
+      "to_year": "November 2022",
+      "employer": "Black Sea Energy Research Centre – Bulgaria",
+      "positions_held": "Expert for the legal & policy assessment for Serbia (20 WD)"
+    },
+    {
+      "from_year": "October 2020",
+      "to_year": "December 2020",
+      "employer": "UNDP Serbia",
+      "positions_held": "National consultant for terminal evaluation of GEF project (28 WD)"
+    },
+    {
+      "from_year": "August 2020",
+      "to_year": "December 2020",
+      "employer": "GIZ DKTI Serbia",
+      "positions_held": "Renewable Energy Expert (30 WD)"
+    },
+    {
+      "from_year": "September 2019",
+      "to_year": "December 2019",
+      "employer": "USAID Serbia",
+      "positions_held": "Local expert – renewable energy (30 WD)"
+    },
+    {
+      "from_year": "April 2019",
+      "to_year": "June 2019",
+      "employer": "RTI USA",
+      "positions_held": "Energy Efficiency Expert  (8 WD)"
+    },
+    {
+      "from_year": "April 2019",
+      "to_year": "June 2019",
+      "employer": "NIRAS Serbia",
+      "positions_held": "Public Policy Expert (2 WD)"
+    },
+    {
+      "from_year": "October 2018",
+      "to_year": "January 2019",
+      "employer": "Exergia Greece",
+      "positions_held": "Local Biomass Expert (20 WD)"
+    },
+    {
+      "from_year": "August 2018",
+      "to_year": "February 2019",
+      "employer": "UNDP Serbia",
+      "positions_held": "Biomass Expert (30 WD)"
+    },
+    {
+      "from_year": "December 2017",
+      "to_year": "March 2019",
+      "employer": "RTI USA",
+      "positions_held": "Renewable Energy Expert  (71 WD)"
+    },
+    {
+      "from_year": "November 2017",
+      "to_year": "July 2018",
+      "employer": "Tractebel Engie Italy",
+      "positions_held": "Team Leader  (37 WD)"
+    },
+    {
+      "from_year": "June 2017",
+      "to_year": "November 2017",
+      "employer": "Tractebel Engie Italy",
+      "positions_held": "Consultant  (24 WD)"
+    },
+    {
+      "from_year": "March 2015",
+      "to_year": "October 2017",
+      "employer": "Tractebel Engineering Italy",
+      "positions_held": "Team Leader  (200 WD)"
+    },
+    {
+      "from_year": "October 2014",
+      "to_year": "January 2015",
+      "employer": "E4Tech (UK) Ltd – London, UK",
+      "positions_held": "Consultant  (12 WD)"
+    },
+    {
+      "from_year": "September 2013",
+      "to_year": "November 2016",
+      "employer": "Imperial College London – UK",
+      "positions_held": "Energy expert on biomass policy and financing mechanisms (36 WD)"
+    },
+    {
+      "from_year": "October 2014",
+      "to_year": "January 2015",
+      "employer": "E4Tech (UK) Ltd – London, UK",
+      "positions_held": "National Consultant for Serbia and Montenegro (6 WD)"
+    },
+    {
+      "from_year": "March 2014",
+      "to_year": "September 2014",
+      "employer": "Ecofys - UK",
+      "positions_held": "Technical and Financial Consultant  (6 WD)"
+    },
+    {
+      "from_year": "January 2014",
+      "to_year": "October 2014",
+      "employer": "Mott Mac Donald – UK",
+      "positions_held": "Public Awareness Expert  (60 WD)"
+    },
+    {
+      "from_year": "December 2013",
+      "to_year": "September 2014",
+      "employer": "Project Management Ltd./Belit d.o.o",
+      "positions_held": "Financial Project Analyst, Energy Program Consultant, Trainer  (44 WD)"
+    },
+    {
+      "from_year": "October",
+      "to_year": "November 2013",
+      "employer": "REKK – Regional Centre for Energy Policy Research, Budapest – Hungary",
+      "positions_held": "Energy expert  (30 WD)"
+    },
+    {
+      "from_year": "August 2013",
+      "to_year": "December 2013",
+      "employer": "Hulla&Co. Human Dynamics – Austria",
+      "positions_held": "Communication/Visibility expert  (15 WD)"
+    },
+    {
+      "from_year": "December 2012",
+      "to_year": "",
+      "employer": "Regional Development Agency Srem – Serbia",
+      "positions_held": "Training/Awareness Raising Expert (2 WD)"
+    },
+    {
+      "from_year": "June 2012",
+      "to_year": "June 2013",
+      "employer": "E4Tech (UK) Ltd – London, UK",
+      "positions_held": "Biomass expert / consultant (9 WD)"
+    },
+    {
+      "from_year": "May 2012",
+      "to_year": "",
+      "employer": "Thermo Line, Belgrade – Serbia",
+      "positions_held": "Renewable Energy Expert  (30 WD)"
+    },
+    {
+      "from_year": "April 2012",
+      "to_year": "",
+      "employer": "Power BNM - Leskovac (Serbia)",
+      "positions_held": "Renewable Energy Expert/Financial Expert  (30 WD)"
+    },
+    {
+      "from_year": "January 2012",
+      "to_year": "",
+      "employer": "Astra Energy - Kragujevac (Serbia)",
+      "positions_held": "Renewable Energy Expert/Financial Expert  (30 WD)"
+    },
+    {
+      "from_year": "November 2011",
+      "to_year": "April 2012",
+      "employer": "Economic Consulting Associates (ECA)UK / Energy Saving Group (Serbia)",
+      "positions_held": "Renewable Energy Expert  (55 WD)"
+    },
+    {
+      "from_year": "November 2011",
+      "to_year": "",
+      "employer": "W&W Energy - Kragujevac (Serbia)",
+      "positions_held": "Renewable Energy Expert/Financial Expert  (30 WD)"
+    },
+    {
+      "from_year": "September 2010",
+      "to_year": "December 2010",
+      "employer": "Food and Agriculture Organization of the United Nations (UN FAO)",
+      "positions_held": "Renewable energy expert  (40 WD)"
+    },
+    {
+      "from_year": "March 2008",
+      "to_year": "April 2011",
+      "employer": "Ministry of Mining and Energy – Republic of Serbia",
+      "positions_held": "Assistant Minister for Renewable Energy Resources (permanent position) (781 WD)"
+    },
+    {
+      "from_year": "July 2007",
+      "to_year": "March 2008",
+      "employer": "Ministry of Mining and Energy – Republic of Serbia",
+      "positions_held": "Media Relations Advisor (permanent position) (85 WD)"
+    },
+    {
+      "from_year": "March 2007",
+      "to_year": "June 2007",
+      "employer": "Raiffeisen Investment AG Austria",
+      "positions_held": "Energy Expert  (15 WD)"
+    },
+    {
+      "from_year": "November 2006",
+      "to_year": "",
+      "employer": "COWI Denmark",
+      "positions_held": "Outreach and communication expert"
+    },
+    {
+      "from_year": "June 2004",
+      "to_year": "December 2004",
+      "employer": "Ministry of Mining and Energy – Republic of Serbia",
+      "positions_held": "Customer Relations Manager (152 WD)"
+    },
+    {
+      "from_year": "November 2002",
+      "to_year": "May 2004",
+      "employer": "EPS Elektrovojvodina Novi Sad (Electric Utility) – Republic of Serbia",
+      "positions_held": "Planning Economist (permanent position)"
+    },
+    {
+      "from_year": "March 2000",
+      "to_year": "November 2002",
+      "employer": "EPS Elektrovojvodina Novi Sad (Electric Utility) – Republic of Serbia",
+      "positions_held": "Director of Public Relations Center (permanent position)"
+    },
+    {
+      "from_year": "January 1997",
+      "to_year": "March 2000",
+      "employer": "EPS Elektrovojvodina Novi Sad (Electric Utility) – Republic of Serbia",
+      "positions_held": "Public Relations Assistant (permanent position)"
+    }
+  ],
+  "detailed_tasks": [
+    "Conducted comparative analysis of water intensity across power generation assets to evaluate resource usage and efficiency",
+    "Assessed the potential impact of climate change on power sector operations and infrastructure",
+    "Collected, validated, and analyzed technical data related to thermal power plants",
+    "Supported data-driven insights to inform investment planning and climate adaptation strategies",
+    "Collaborated with cross-functional teams to synthesize findings into actionable recommendations"
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Assessment of the water intensity of the Serbian power sector",
+      "year": "June 2017 – November 2017",
+      "location": "Serbia",
+      "client": "Tractebel Engie Italy",
+      "main_project_features": "Assessment of the water intensity of the power sectors in Turkey and Serbia",
+      "positions_held": "Consultant",
+      "activities_performed": "Gathered data, comparative assessment within EBRD funded project"
+    },
+    {
+      "project_name": "Sector Study on Biomass-based Heating in the Western Balkans",
+      "year": "March 2015 – October 2017",
+      "location": "Western Balkans / Albania, BiH, Croatia, FYROM, Kosovo, Montenegro, Serbia",
+      "client": "Tractebel Engineering Italy",
+      "main_project_features": "Identify viable investment options and policy measures to increase the use of biomass for heating sustainably",
+      "positions_held": "Team Leader",
+      "activities_performed": "Managed team, quality management, budget control, stakeholder engagement"
+    },
+    {
+      "project_name": "Raising public awareness on biomass-based heating in the Western Balkans",
+      "year": "November 2017 – July 2018",
+      "location": "Western Balkans / Albania, BiH, Croatia, FYROM, Kosovo, Montenegro, Serbia",
+      "client": "Tractebel Engie Italy",
+      "main_project_features": "Raise awareness of national and local decision-makers, the private sector, consumers, and other stakeholders of potential benefits and existing barriers to sustainable scale-up of biomass for heating",
+      "positions_held": "Team Leader",
+      "activities_performed": "Responsible for advisory package, quality review of deliverables, monitoring procedures"
+    },
+    {
+      "project_name": "Preparation of economic incentives for support of electricity and heat production from renewable energy sources and from combined heat and power generation",
+      "year": "November 2011 – April 2012",
+      "location": "Serbia",
+      "client": "Economic Consulting Associates (ECA)UK / Energy Saving Group (Serbia)",
+      "main_project_features": "EBRD-funded project on support of electricity and heat production from renewable sources",
+      "positions_held": "Renewable Energy Expert",
+      "activities_performed": "Contributed to preparation of economic incentives"
+    }
+  ],
+  "world_bank_affiliation": "Biomass-Based Heating in the Western Balkans – A Roadmap for Sustainable Development, World Bank, 2017"
+}

@@ -1,0 +1,50 @@
+{
+  "personal_info": {
+    "full_name": "Arjun Mehta",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "Senior Solar Energy Engineer",
+  "employer": "",
+  "education": [
+    {
+      "institution": "TERI University",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": ""
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "countries_of_experience": [
+    "India"
+  ],
+  "languages": [
+    {
+      "language": "Arabic",
+      "speaking": "Fair",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [],
+  "detailed_tasks": [
+    "Deliver renewable energy feasibility support.",
+    "Select activities for resilience in energy/water interfaces.",
+    "Support design of renewable systems with climate resilience."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Utility-scale solar farm",
+      "year": "",
+      "location": "राजस्थान",
+      "client": "",
+      "main_project_features": "50MW",
+      "positions_held": "",
+      "activities_performed": "Supported design and implementation of a 50MW solar farm with flood management and climate resilience."
+    }
+  ],
+  "world_bank_affiliation": ""
+}

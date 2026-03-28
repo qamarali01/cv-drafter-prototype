@@ -1,0 +1,17 @@
+{
+  "session_id": "20260328-105511-989246",
+  "created_at": "2026-03-28T10:55:12.000305",
+  "source_cv_path": "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260328-105511-989246/source_cv.docx",
+  "brief": {
+    "target_format": "world_bank",
+    "terms_of_reference": "",
+    "job_description": "",
+    "page_limit": 3,
+    "recruiter_comments": "",
+    "source_cv_text": ""
+  },
+  "recruiter_comments_history": [],
+  "output_docx_paths": [
+    "/Users/qamarali/Desktop/gtc-dvb/cv-drafter/runs/20260328-105511-989246/output_round_01_world_bank.docx"
+  ]
+}

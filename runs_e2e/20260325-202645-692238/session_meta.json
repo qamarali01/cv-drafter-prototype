@@ -1,0 +1,17 @@
+{
+  "session_id": "20260325-202645-692238",
+  "created_at": "2026-03-25T20:26:45.692514",
+  "source_cv_path": "sample-testing-cv/solar_engineer_cv.docx",
+  "brief": {
+    "target_format": "world_bank",
+    "terms_of_reference": "",
+    "job_description": "",
+    "page_limit": null,
+    "recruiter_comments": "",
+    "source_cv_text": ""
+  },
+  "recruiter_comments_history": [],
+  "output_docx_paths": [
+    "runs_e2e/20260325-202645-692238/output_round_01_world_bank.docx"
+  ]
+}

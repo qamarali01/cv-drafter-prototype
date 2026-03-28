@@ -1,0 +1,167 @@
+{
+  "personal_info": {
+    "full_name": "Dejan Stojadinović",
+    "date_of_birth": "16 February 1971",
+    "nationality": "Serbian",
+    "email": "",
+    "phone": "",
+    "address": ""
+  },
+  "proposed_position": "",
+  "employer": "",
+  "education": [
+    {
+      "institution": "University of Novi Sad, Serbia",
+      "degree": "University Degree in Economics (Master Level)",
+      "date_obtained": "Dec 1996"
+    }
+  ],
+  "certifications": [],
+  "training": [
+    "International Seminar for Officers – Renewable Energy, Environment & Hygiene; Biogas Institute, Chengdu, China, October 2008",
+    "NL Agency Netherlands – Sustainable Biomass and Biofuels, June 2009",
+    "US International Visitor Leadership Program – Energy Security & Clean Energy Initiatives, September – October 2010"
+  ],
+  "publications": [
+    "Modeling and Optimization of Biomass Supply Chains – Top-Down and Bottom-Up Assessment for Agricultural, Forest and Waste Feedstock | Academic Press/Elsevier, 2017 (ISBN 978-0-12-812303-4)",
+    "Biomass-Based Heating in the Western Balkans – A Roadmap for Sustainable Development | World Bank, 2017",
+    "Prospects for Wind and Solar Energy in Serbia | Serbian Academy of Sciences and Arts: Energy and Environment, Belgrade, 2013 (ISBN 978-86-7025-609-5)",
+    "Serbia: Enhancing Energy Efficiency and the Use of Renewable Energy Sources | Energy Analyst for magazines Ekonomist and Energyobserver (Jun 2005 – Jun 2007). All published articles available at seeEnergy.blogspot.com",
+    "Energy Policy Analysis – Various articles on renewable energy policy, biomass development, and sustainable energy transitions in the Western Balkans region published in various international and regional journals and conference proceedings"
+  ],
+  "countries_of_experience": [
+    "Serbia",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "North Macedonia",
+    "Kosovo",
+    "Montenegro",
+    "Moldova"
+  ],
+  "languages": [
+    {
+      "language": "Serbian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Bosnian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Montenegrin",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Macedonian",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Poor"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "1997",
+      "to_year": "Present",
+      "employer": "Self-Employed",
+      "positions_held": "Independent Energy Consultant"
+    },
+    {
+      "from_year": "Mar 2015",
+      "to_year": "Oct 2017",
+      "employer": "Tractebel Engie Italy (World Bank & WBIF)",
+      "positions_held": "Team Leader – Biomass-Based Heating Project"
+    },
+    {
+      "from_year": "Nov 2017",
+      "to_year": "Jul 2018",
+      "employer": "Tractebel Engie Italy (World Bank & WBIF funded)",
+      "positions_held": "Team Leader – Awareness Raising on Biomass Heating"
+    },
+    {
+      "from_year": "Mar 2008",
+      "to_year": "Apr 2011",
+      "employer": "Ministry of Mining and Energy, Republic of Serbia",
+      "positions_held": "Assistant Minister of Renewable Resources"
+    },
+    {
+      "from_year": "Jul 2007",
+      "to_year": "Mar 2008",
+      "employer": "Ministry of Mining and Energy, Serbia",
+      "positions_held": "Media Relations Advisor"
+    },
+    {
+      "from_year": "Aug 2013",
+      "to_year": "Dec 2013",
+      "employer": "Hulla&Co. Human Dynamics, Austria",
+      "positions_held": "Communication/Visibility Expert"
+    }
+  ],
+  "detailed_tasks": [
+    "Conducted capacity building workshops for solar developers, drafting training concepts and delivering sessions.",
+    "Analyzed Levelized Cost of Heating in Europe and Central Asia, identifying technological options for sustainable heating transitions.",
+    "Prepared regulatory frameworks and draft bylaws for prosumers in Serbia, enhancing renewable energy integration.",
+    "Drafted strategic roadmaps for energy storage development, focusing on legal assessments of power-gas sector coupling.",
+    "Conducted terminal evaluations of GEF projects on energy management systems, assessing project impacts and outcomes."
+  ],
+  "relevant_projects": [
+    {
+      "project_name": "Trainer – Solar Developer Capacity Building",
+      "year": "Apr 2023",
+      "location": "Serbia",
+      "client": "Energy Cooperative ‘Elektropionir’",
+      "main_project_features": "Capacity building workshops for solar developers",
+      "positions_held": "Trainer",
+      "activities_performed": "Drafted training concept and conducted workshops"
+    },
+    {
+      "project_name": "Energy Consultant – Sustainable Heating Analysis",
+      "year": "Jun 2022 – Jan 2023",
+      "location": "Serbia",
+      "client": "DHInfrastructure / World Bank",
+      "main_project_features": "Analyzed Levelized Cost of Heating in Europe and Central Asia",
+      "positions_held": "Energy Consultant",
+      "activities_performed": "Identified technological options for sustainable heating transition"
+    },
+    {
+      "project_name": "Local Expert – Renewable Energy & Prosumers",
+      "year": "Apr 2021 – Dec 2021",
+      "location": "Serbia",
+      "client": "USAID Serbia",
+      "main_project_features": "Regulatory framework for prosumers in Serbia",
+      "positions_held": "Local Expert",
+      "activities_performed": "Preparation of regulatory framework and draft bylaws"
+    },
+    {
+      "project_name": "Expert – Legal & Policy Assessment",
+      "year": "Jan 2021 – Nov 2022",
+      "location": "Bulgaria",
+      "client": "Black Sea Energy Research Centre",
+      "main_project_features": "Legal assessment of power-gas sector coupling",
+      "positions_held": "Expert",
+      "activities_performed": "Drafted strategic roadmap for Energy Storage development"
+    },
+    {
+      "project_name": "National Consultant – Terminal Evaluation",
+      "year": "Oct 2020 – Dec 2020",
+      "location": "Serbia",
+      "client": "UNDP Serbia / Global Environment Facility (GEF)",
+      "main_project_features": "Evaluation of GEF project on energy management systems",
+      "positions_held": "National Consultant",
+      "activities_performed": "Terminal evaluation of GEF project 'Removing Barriers to Promote Energy Management Systems'"
+    }
+  ],
+  "world_bank_affiliation": ""
+}

@@ -1,0 +1,108 @@
+{
+  "personal_info": {
+    "full_name": "Rohan Sharma",
+    "date_of_birth": "",
+    "nationality": "",
+    "email": "rohan.sharma@email.com",
+    "phone": "+91-9876543210",
+    "address": "New Delhi, India"
+  },
+  "proposed_position": "Senior Renewable Energy Consultant",
+  "employer": "",
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "degree": "M.Tech in Renewable Energy",
+      "date_obtained": "2016"
+    },
+    {
+      "institution": "NIT Jaipur",
+      "degree": "B.Tech in Electrical Engineering",
+      "date_obtained": "2014"
+    }
+  ],
+  "certifications": [
+    "Certified Renewable Energy Professional (CREP)",
+    "PMP (Project Management Professional)"
+  ],
+  "training": [],
+  "countries_of_experience": [
+    "India",
+    "Kenya",
+    "Tanzania"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    },
+    {
+      "language": "Hindi",
+      "speaking": "Good",
+      "reading": "Good",
+      "writing": "Good"
+    }
+  ],
+  "employment_record": [
+    {
+      "from_year": "2021",
+      "to_year": "Present",
+      "employer": "GreenGrid Consulting",
+      "positions_held": "Senior Consultant – Renewable Energy"
+    },
+    {
+      "from_year": "2018",
+      "to_year": "2021",
+      "employer": "Terra Advisory",
+      "positions_held": "Energy Analyst"
+    },
+    {
+      "from_year": "2016",
+      "to_year": "2018",
+      "employer": "SunPower India",
+      "positions_held": "Junior Engineer"
+    }
+  ],
+  "detailed_tasks": [],
+  "relevant_projects": [
+    {
+      "project_name": "120 MW Solar + Storage Project",
+      "year": "2021–Present",
+      "location": "India",
+      "client": "ADB",
+      "main_project_features": "Lead feasibility and due diligence, manage stakeholder coordination",
+      "positions_held": "Lead Consultant",
+      "activities_performed": "Led feasibility; managed stakeholder coordination; developed LCOE models."
+    },
+    {
+      "project_name": "Rural Electrification Program",
+      "year": "2018–2021",
+      "location": "Kenya, Tanzania",
+      "client": "World Bank",
+      "main_project_features": "Supported electrification program",
+      "positions_held": "Energy Analyst",
+      "activities_performed": "Supported program, prepared technical reports, performed risk analysis."
+    },
+    {
+      "project_name": "50 MW Wind Farm Feasibility Study",
+      "year": "",
+      "location": "Gujarat",
+      "client": "",
+      "main_project_features": "Feasibility study",
+      "positions_held": "",
+      "activities_performed": ""
+    },
+    {
+      "project_name": "Commercial Rooftop Solar Portfolio",
+      "year": "",
+      "location": "",
+      "client": "",
+      "main_project_features": "10 MW cumulative",
+      "positions_held": "",
+      "activities_performed": ""
+    }
+  ],
+  "world_bank_affiliation": ""
+}
